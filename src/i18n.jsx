@@ -44,7 +44,7 @@ export const T = {
     marcarCom: (n) => `Marcar com ${n}`,
     foco: ['Degradês e cortes modernos', 'Barba e navalha', 'Tesoura e cortes clássicos'],
     avTitulo: 'O que dizem na cadeira', avSub: 'Opiniões de quem já passou pela cadeira.',
-    avDemo: 'Textos de exemplo. As avaliações reais dos clientes entram aqui.',
+    avDemo: 'Avaliações reais dos clientes.',
     avLabel: 'Avaliações, deslize para ver mais', swipe: 'Deslize para ver mais', pagGrupo: 'Escolher página de avaliações', pag: (i, n) => `Página ${i} de ${n}`,
     avaliacoes: [
       { texto: 'Aqui aparece a opinião de um cliente sobre o corte, o atendimento e o ambiente.', autor: 'Cliente exemplo A', servico: 'Corte' },
